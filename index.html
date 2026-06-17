@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fetch MVC</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container-fluid p-0">
+
+        <h1 class="text-center">FETCH API MVC - USUARIOS</h1>
+
+        <!-- BUSCAR -->
+        <h3>Listar Usuario</h3>
+
+        <!-- LISTAR -->
+        <button class="btn btn-primary mb-3" onclick="listarUsuarios()">
+            Listar Usuarios
+        </button>
+
+        <table class="table table-bordered table-striped">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nombre</th>
+                    <th>Usuario</th>
+                    <th>Email</th>
+                    <th>Calle</th>
+                    <th>Suite</th>
+                    <th>Ciudad</th>
+                    <th>Zipcode</th>
+                    <th>Teléfono</th>
+                    <th>Website</th>
+                    <th>Empresa</th>
+                </tr>
+            </thead>
+
+            <tbody id="tablaUsuarios"></tbody>
+        </table>
+
+        <!-- BUSCAR -->
+        <h3>Buscar Usuario por ID</h3>
+
+        <input type="number" id="idUsuario" class="form-control mb-2" placeholder="Ingrese ID">
+
+        <button class="btn btn-success mb-3" onclick="buscarUsuario()">
+            Buscar
+        </button>
+
+        <table class="table table-bordered">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nombre</th>
+                    <th>Usuario</th>
+                    <th>Email</th>
+                    <th>Calle</th>
+                    <th>Suite</th>
+                    <th>Ciudad</th>
+                    <th>Zipcode</th>
+                    <th>Teléfono</th>
+                    <th>Website</th>
+                    <th>Empresa</th>
+                </tr>
+            </thead>
+
+            <tbody id="resultadoUsuario"></tbody>
+        </table>
+
+        <!-- CREAR PUBLICACION -->
+        <h3>Crear Publicacion (POST)</h3>
+
+        <input type="text" id="titulo" class="form-control mb-2" placeholder="Título">
+        <input type="text" id="cuerpo" class="form-control mb-2" placeholder="Contenido">
+        <input type="number" id="userId" class="form-control mb-2" placeholder="User ID">
+
+        <button class="btn btn-warning mb-3" onclick="enviarPublicacion()">
+            Crear Publicación
+        </button>
+
+        <div id="resultadoPublicacion"></div>
+
+    </div>
+
+    <script src="model.js"></script>
+    <script src="view.js"></script>
+    <script src="controller.js"></script>
+
+</body>
+
+</html>
